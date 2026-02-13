@@ -1,0 +1,51 @@
+name: carease_app
+description: A comprehensive healthcare app for managing care for elderly individuals.
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Navigation and Routing
+  get: ^4.6.6
+
+  # State Management (optional, but useful)
+  provider: ^6.1.0
+
+  # Icons
+  flutter_svg: ^2.0.10
+
+  # UI and Animations
+  animations: ^2.0.11
+
+  # Utils
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Uncomment below when you add asset files
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+
+  # fonts:
+  #   - family: Inter
+  #     fonts:
+  #       - asset: assets/fonts/Inter-Regular.ttf
+  #       - asset: assets/fonts/Inter-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Inter-Bold.ttf
+  #         weight: 700

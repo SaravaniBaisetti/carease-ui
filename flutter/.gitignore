@@ -1,0 +1,143 @@
+# Dart/Flutter
+.dart_tool/
+.flutter/
+**/.dart_tool/
+**/.flutter/
+
+# Dependencies
+pubspec.lock
+packages
+.packages
+.pub-cache/
+.pub/
+
+# iOS
+ios/.symlinks/
+ios/.generated/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/set_flutter_properties.sh
+ios/Flutter/flutter_export_environment.sh
+ios/Pod/**/*
+ios/Gems.lock
+.ios/
+ios/**/*.mode1v3
+ios/**/*.mode2v3
+ios/**/*.moved-aside
+ios/**/*.pbxuser
+ios/**/*.perspectivev3
+ios/**/*sync/
+ios/**/.sconsign.dblite
+ios/**/.tags*
+ios/**/.vscode/
+ios/**/xcuserdata/
+ios/**/project.xcworkspace/
+ios/**/xcuserdata/
+ios/**/*.xcworkspace/contents.xcworkspacedata
+ios/**/*.jitprofile
+ios/Podfile.lock
+
+# Android
+android/.gradle/
+android/.gradle
+android/build/
+android/captures/
+android/.gradle/
+android/*.iml
+android/*.keystore
+android/key.jks
+android/key.properties
+android/local.properties
+android/app/debug/
+android/app/release/
+android/.idea/
+android/**/.gradle/
+android/**/build/
+android/**/local.properties
+
+# Web
+web/js/
+web/lib/
+web/wasm/
+
+# Linux
+linux/flutter/generated_plugins.cmake
+linux/flutter/generated_plugin_*.so
+
+# Windows
+windows/flutter/generated_plugins.cmake
+windows/flutter/generated_plugins.cc
+windows/flutter/generated_plugins.h
+windows/flutter/generated_plugins_registry.h
+
+# macOS
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/Flutter-Debug.xcconfig
+macos/Flutter/Flutter-Release.xcconfig
+macos/Flutter/Flutter-Debug.xcconfig
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Analysis
+analysis_options.yaml.bak
+
+# Sublime Text
+.sublime-project
+.sublime-workspace
+
+# Visual Studio Code
+.vscode/
+.vscode/**/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Xcode
+xcuserdata/
+.Xcode.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.swp
+*.swo
+*~
+.history
+.classpath
+.project
+.settings/
+*.sublime-workspace
+
+# Build artifacts
+build/
+dist/
+
+# Generated files
+.generated/
+lib/generated/
+
+# Test coverage
+coverage/
+*.lcov
+
+# Firebase
+firebase/
+.firebase/
+
+# Environment
+config/secrets.dart
+config/api_keys.dart
